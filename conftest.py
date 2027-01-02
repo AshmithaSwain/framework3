@@ -12,5 +12,5 @@ def sample():
     driver.get("https://www.saucedemo.com/")
     sleep(3)
     yield driver
-    sleep(3)
+    sleep(10)
     driver.quit()

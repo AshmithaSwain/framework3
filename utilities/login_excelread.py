@@ -9,3 +9,9 @@ def read_second_row():
     un = row[1]
     pwd = row[2]
     return un, pwd
+
+def read_third_row():
+    row = sheet.row_values(2)
+    un = row[1]
+    pwd = row[2]
+    return un, pwd
